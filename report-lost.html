@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPORT-LOST ITEM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="report-lost.js" defer></script>
+</head>
+<body class="home-page">
+
+<header class="home-header">
+
+    <h1>DYPCOE</h1>
+
+    <h2>REPORT A LOST ITEM</h2>
+
+    <p>Help us reunite you with your lost belongings.</p>
+
+</header>
+
+
+<nav class="main-navigation">
+
+    <a href="2.home.html">Home</a>
+
+    <a href="report-lost.html">Report Lost Item</a>
+
+    <a href="report-found.html">Report Found Item</a>
+
+</nav>
+
+
+<main class="report-section">
+
+    <form id="lostItemForm">
+
+        <label for="itemName">Item Name</label>
+        <input type="text" id="itemName" placeholder="Enter item name" required>
+
+        <label for="category">Item Category</label>
+        <select id="category" required>
+            <option value="">Select category</option>
+            <option>Electronics</option>
+            <option>Books and Notes</option>
+            <option>Bags</option>
+            <option>Accessories</option>
+            <option>Other</option>
+        </select>
+
+        <label for="description">Item Description</label>
+        <textarea id="description" placeholder="Describe your lost item..." required></textarea>
+
+        <label for="itemImage">Upload Item Photograph</label>
+        <input type="file" id="itemImage" accept="image/*">
+
+        <label for="lostDate">Date Lost</label>
+        <input type="date" id="lostDate" required>
+
+        <label for="lostTime">Time Lost</label>
+        <input type="time" id="lostTime">
+
+        <label for="lostLocation">Location Lost</label>
+        <input type="text" id="lostLocation" placeholder="Where did you lose it?" required>
+
+        <label for="contact">Contact Information</label>
+        <input type="text" id="contact" placeholder="Phone number or email" required>
+
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" placeholder="Any other information..."></textarea>
+
+        <button type="submit" class="start-btn">Submit Lost Item</button>
+
+    </form>
+
+</main>
+
+    
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOST & FOUND-HOME</title>
+   <link rel="stylesheet" href="style.css">
+   <script src="script.js" defer></script>
+
+</head>
+<body class="home-page">
+
+    <!-- Website heading -->
+    <header class="home-header">
+
+        <h1>DYPCOE</h1>
+        <h2>THE LOST & FOUND ARCHIVES</h2>
+
+    </header>
+
+
+<nav class="main-navigation">
+
+    <a href="2.home.html">Home</a>
+
+    <a href="report-lost.html">Report Lost Item</a>
+
+    <a href="report-found.html">Report Found Item</a>
+
+</nav>
+
+
+
+    <!-- Search bar -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for an item..."
+        >
+
+    </section>
+
+
+    <!-- Navigation tabs -->
+    <nav class="filter-nav">
+
+        <button class="filter-btn active" data-filter="all">
+            ALL
+        </button>
+
+        <button class="filter-btn" data-filter="lost">
+            LOST
+        </button>
+
+        <button class="filter-btn" data-filter="found">
+            FOUND
+        </button>
+
+    </nav>
+
+
+    <!-- Main item section -->
+    <main class="items-section">
+
+        <h2>THE NOTICE BOARD</h2>
+
+        <div class="items-container">
+
+
+            <!-- Watch card -->
+            <div class="item-card" data-type="lost"
+            data-description="A black wrist watch with a round dial."
+     data-location="College Library"
+     data-date="15 December 2026"
+     data-contact="student@example.com" 
+     data-time="11:30 AM"
+data-comment="I last saw this item near the college library.">
+
+
+                <img src="watch.png" alt="Watch">
+
+                <h3>Watch</h3>
+
+                <span class="status lost">LOST</span>
+
+                <a href="#" class="details-link">
+                    View Details →
+                </a>
+
+            </div>
+
+
+            <!-- Book card -->
+            <div class="item-card" data-type="found">
+
+                <img src="book.png" alt="Book">
+
+                <h3>Book</h3>
+
+                <span class="status found">FOUND</span>
+
+                <a href="#" class="details-link">
+                    View Details →
+                </a>
+
+            </div>
+
+
+            <!-- Bag card -->
+            <div class="item-card" data-type="lost">
+
+                <img src="bag.png" alt="Bag">
+
+                <h3>Bag</h3>
+
+                <span class="status lost">LOST</span>
+
+                <a href="#" class="details-link">
+                    View Details →
+                </a>
+
+            </div>
+
+
+        </div>
+
+        <p id="noResults" hidden>
+            No matching items found.
+        </p>
+
+    </main>
+
+<!-- ITEM DETAILS POPUP -->
+<div class="modal-overlay" id="itemModal">
+
+    <div class="modal-content">
+
+        <button class="close-btn" id="closeModal">&times;</button>
+
+        <img src="" alt="Item Image" id="modalImage">
+
+        <h2 id="modalName">Item Name</h2>
+
+        <span id="modalStatus" class="status"></span>
+
+        <p id="modalDescription"></p>
+
+        <p><strong>Location:</strong> <span id="modalLocation"></span></p>
+
+        <p><strong>Date:</strong> <span id="modalDate"></span></p>
+
+        <p><strong>Contact:</strong> <span id="modalContact"></span></p>
+
+        <p><strong>Time:</strong> <span id="modalTime"></span></p>
+
+<p><strong>Comment:</strong> <span id="modalComment"></span></p>
+    </div>
+
+</div>
+
+</body>
+</html>

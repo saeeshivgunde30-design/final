@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REPORT-FOUND ITEM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="report-found.js" defer></script>
+</head>
+<body class="home-page">
+    <header class="home-header">
+
+    <h1>DYPCOE</h1>
+
+    <h2>REPORT A FOUND ITEM</h2>
+
+    <p>Help us reunite lost belongings with their owners.</p>
+
+</header>
+
+
+<nav class="main-navigation">
+
+    <a href="2.home.html">Home</a>
+
+    <a href="report-lost.html">Report Lost Item</a>
+
+    <a href="report-found.html">Report Found Item</a>
+
+</nav>
+
+
+<main class="report-section">
+
+    <form id="foundItemForm">
+
+        <label for="itemName">Item Name</label>
+        <input type="text" id="itemName" placeholder="Enter item name" required>
+
+        <label for="category">Item Category</label>
+        <select id="category" required>
+            <option value="">Select category</option>
+            <option>Electronics</option>
+            <option>Books and Notes</option>
+            <option>Bags</option>
+            <option>Accessories</option>
+            <option>Other</option>
+        </select>
+
+        <label for="description">Item Description</label>
+        <textarea id="description" placeholder="Describe the item you found..." required></textarea>
+
+        <label for="itemImage">Upload Item Photograph</label>
+        <input type="file" id="itemImage" accept="image/*">
+
+        <label for="foundDate">Date Found</label>
+        <input type="date" id="foundDate" required>
+
+        <label for="foundTime">Time Found</label>
+        <input type="time" id="foundTime">
+
+        <label for="foundLocation">Location Found</label>
+        <input type="text" id="foundLocation" placeholder="Where did you find it?" required>
+
+        <label for="contact">Contact Information</label>
+        <input type="text" id="contact" placeholder="Phone number or email" required>
+
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" placeholder="Any other information..."></textarea>
+
+        <button type="submit" class="start-btn">Submit Found Item</button>
+
+    </form>
+
+</main>
+
+    
+</body>
+</html>
